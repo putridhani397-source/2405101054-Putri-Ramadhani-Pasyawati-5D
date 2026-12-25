@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Konversi Nilai</title>
+
+    <script>
+        function konversiNilai() {
+
+            var nilai = Number(document.getElementById("nilai").value);
+            var hasil = "";
+
+            if (document.getElementById("nilai").value === "") {
+                alert("Masukkan nilai terlebih dahulu!");
+                return;
+            }
+
+            if (nilai < 0 || nilai > 100 || !Number.isInteger(nilai)) {
+                alert("Masukkan nilai bulat antara 0 sampai 100!");
+                return;
+            }
+
+            if (nilai <= 40) {
+                hasil = "E";
+            } else if (nilai <= 55) {
+                hasil = "D";
+            } else if (nilai <= 60) {
+                hasil = "C";
+            } else if (nilai <= 65) {
+                hasil = "BC";
+            } else if (nilai <= 70) {
+                hasil = "B";
+            } else if (nilai <= 80) {
+                hasil = "AB";
+            } else {
+                hasil = "A";
+            }
+
+            document.getElementById("hasil").innerHTML =
+                "Nilai angka: " + nilai +
+                "<br>Nilai huruf: " + hasil;
+        }
+    </script>
+</head>
+
+<body>
+
+    <h2>PROGRAM KONVERSI NILAI</h2>
+
+    <p>Masukkan Nilai Angka (0-100):</p>
+
+    <input type="number" id="nilai" min="0" max="100">
+
+    <button onclick="konversiNilai()">KONVERSI</button>
+
+    <h3 id="hasil"></h3>
+
+</body>
+</html>

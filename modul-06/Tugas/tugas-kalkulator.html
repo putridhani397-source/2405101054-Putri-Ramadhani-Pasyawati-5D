@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kalkulator Sederhana</title>
+
+    <script>
+        function hitung(operator) {
+
+            var bil1 = document.getElementById("bil1").value;
+            var bil2 = document.getElementById("bil2").value;
+
+            if (bil1 === "" || bil2 === "") {
+                alert("Masukkan kedua bilangan terlebih dahulu!");
+                return;
+            }
+
+            bil1 = Number(bil1);
+            bil2 = Number(bil2);
+
+            var hasil;
+
+            if (operator == "+") {
+                hasil = bil1 + bil2;
+            } 
+            else if (operator == "-") {
+                hasil = bil1 - bil2;
+            } 
+            else if (operator == "*") {
+                hasil = bil1 * bil2;
+            } 
+            else if (operator == "/") {
+
+                if (bil2 == 0) {
+                    alert("Bilangan tidak dapat dibagi dengan nol!");
+                    return;
+                }
+
+                hasil = bil1 / bil2;
+            }
+
+            document.getElementById("hasil").value = hasil;
+        }
+
+        function resetKalkulator() {
+            document.getElementById("bil1").value = "";
+            document.getElementById("bil2").value = "";
+            document.getElementById("hasil").value = "";
+        }
+    </script>
+</head>
+
+<body>
+
+    <h2>KALKULATOR SEDERHANA</h2>
+
+    <p>
+        Bil 1:
+        <input type="number" id="bil1">
+    </p>
+
+    <p>
+        Bil 2:
+        <input type="number" id="bil2">
+    </p>
+
+    <p>Operasi Aritmatika:</p>
+
+    <button onclick="hitung('+')">+</button>
+
+    <button onclick="hitung('-')">-</button>
+
+    <button onclick="hitung('*')">x</button>
+
+    <button onclick="hitung('/')">/</button>
+
+    <p>
+        Hasil:
+        <input type="text" id="hasil" readonly>
+    </p>
+
+    <button onclick="resetKalkulator()">RESET</button>
+
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEB PORTOFOLIO</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+        .container {
+            margin: 30px auto;
+            width: 800px;
+            max-width: 95%;
+            overflow: hidden;
+        }
+        .judul {
+            padding: 10px;
+            font-size: 20px;
+            letter-spacing: 2px;
+        }
+        .navigasi {
+            background-color: #eeeeee;
+            padding: 8px;
+        }
+        .navigasi ul {
+            list-style: none;
+        }
+        .navigasi li {
+            display: inline-block;
+            background-color: #252525;
+            width: 150px;
+            padding: 12px;
+            margin-right: 5px;
+            text-align: center;
+            border: 2px solid #555555;
+        }
+        .navigasi a {
+            color: white;
+            text-decoration: none;
+            font-size: 13px;
+        }
+        .navigasi li:hover {
+            background-color: #666666;
+        }
+        .banner {
+            height: 130px;
+            background-image:
+                linear-gradient(
+                    rgba(0,0,0,0.15),
+                    rgba(0,0,0,0.15)
+                ),
+                url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e");
+
+            background-size: cover;
+            background-position: center;
+        }
+        .konten {
+            display: flex;
+            min-height: 260px;
+        }
+        .sidebar {
+            width: 200px;
+            min-height: 260px;
+            background-color: #252a35;
+            color: white;
+            padding: 25px 20px;
+        }
+        .sidebar h3 {
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+        .sidebar p {
+            font-size: 11px;
+            line-height: 1.7;
+            text-align: justify;
+        }
+        .main {
+            width: 600px;
+            background-color: white;
+            padding: 20px;
+        }
+        .pendidikan {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        .kotak {
+            width: 80px;
+            height: 65px;
+            background-color: #555555;
+            border: 4px solid #222222;
+            color: white;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 15px;
+        }
+        .kotak:hover {
+            background-color: #888888;
+        }
+        .deskripsi {
+            padding: 0 10px;
+            font-size: 11px;
+            line-height: 1.6;
+            text-align: justify;
+        }
+        .deskripsi h3 {
+            font-size: 12px;
+            margin-bottom: 8px;
+        }
+        .footer {
+            height: 30px;
+            background-color: #252525;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 10px;
+        }
+
+        @media screen and (max-width: 600px) {
+            .container {
+                width: 95%;
+            }
+            .navigasi li {
+                width: 30%;
+                margin-right: 0;
+                padding: 10px 3px;
+            }
+            .navigasi a {
+                font-size: 10px;
+            }
+            .konten {
+                flex-direction: column;
+            }
+            .sidebar,
+            .main {
+                width: 100%;
+            }
+            .pendidikan {
+                flex-wrap: wrap;
+            }
+            .kotak {
+                width: 65px;
+                height: 60px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="judul">
+            <h3>WEB PORTOFOLIO</h3>
+        </div>
+
+        <div class="navigasi">
+            <ul>
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#profil">PROFIL</a></li>
+                <li><a href="#pendidikan">PENDIDIKAN</a></li>
+                <li><a href="#contact">KONTAK</a></li>
+            </ul>
+        </div>
+
+        <div class="banner" id="home">
+        </div>
+
+        <div class="konten">
+
+            <div class="sidebar" id="profil">
+                <h3>TENTANG AKU</h3>
+                <p>
+                    Haloo! Perkenalkan, nama saya Putri Ramadhani Pasyawati.
+                    Saya adalah seorang mahasiswi Teknik Informatika yang sedang menempuh pendidikan di perguruan tinggi di Universitas PGRI Madiun.
+                    Saya memiliki ketertarikan dalam bidang teknologi informasi, khususnya pembuatan website menggunakan HTML dan CSS.
+                    Website ini dibuat sebagai tugas praktikum CSS Layouting.
+                </p>
+            </div>
+
+            <div class="main">
+
+                <div class="pendidikan">
+                    <div class="kotak">SD</div>
+                    <div class="kotak">SMP</div>
+                    <div class="kotak">SMA</div>
+                    <div class="kotak">S1</div>
+                </div>
+
+                <div class="deskripsi">
+                    <h3>Kisah Sekolahku</h3>
+                    <p>
+                        Perjalanan pendidikan saya dimulai dari Sekolah Dasar (SD), kemudian berlanjut ke Sekolah Menengah Pertama (SMP) dan Sekolah Menengah Atas (SMA). Setiap jenjang pendidikan memberikan banyak pengalaman, pengetahuan, serta kenangan yang berharga. Saat ini, saya sekarang sedang melanjutkan pendidikan di Universitas PGRI Madiun dengan mengambil Program Studi Teknik Informatika. Saya berharap dapat terus mengembangkan kemampuan, khususnya di bidang teknologi informasi, serta meraih cita-cita yang saya impikan.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer" id="contact">
+            <p>WEB PORTOFOLIO | Tugas Praktikum CSS Layouting</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
