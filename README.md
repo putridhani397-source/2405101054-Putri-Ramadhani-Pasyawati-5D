@@ -1,4 +1,4 @@
-# Repository Praktikum Mobile Programming
+# Repository Praktikum Pemrograman Web Dasar
 
 ## Identitas Mahasiswa
 
