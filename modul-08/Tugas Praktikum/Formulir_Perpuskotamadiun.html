@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Perpustakaan Kota Madiun</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            width: 500px;
+            max-width: 100%;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 8px #ccc;
+            box-sizing: border-box;
+        }
+
+        h2 {
+            text-align: center;
+            color: #365B3D;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-top: 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .simpan {
+            background-color: #365B3D;
+            color: white;
+        }
+
+        .reset {
+            background-color: #ddd;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Perpustakaan Kota Madiun</h2>
+    <p style="text-align:center;">
+        Formulir Peminjaman Buku
+    </p>
+
+    <form action="simpan_perpustakaan.php" method="POST">
+
+        <label>ID Anggota:</label>
+        <input type="text" name="id_anggota" required>
+
+        <label>Nama Anggota:</label>
+        <input type="text" name="nama_anggota" required>
+
+        <label>Alamat:</label>
+        <textarea name="alamat" rows="3" required></textarea>
+
+        <label>Nomor Telepon:</label>
+        <input type="tel" name="no_telepon" required>
+
+        <label>Judul Buku:</label>
+        <input type="text" name="judul_buku" required>
+
+        <label>Tanggal Peminjaman:</label>
+        <input type="date" name="tanggal_peminjaman" required>
+
+        <button type="submit" class="simpan">
+            Simpan Data
+        </button>
+
+        <button type="reset" class="reset">
+            Reset
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
